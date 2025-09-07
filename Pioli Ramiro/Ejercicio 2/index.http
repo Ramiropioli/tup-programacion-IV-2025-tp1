@@ -1,0 +1,34 @@
+@url = http://localhost:4000
+### Agregar alumno nuevo
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+  "nombre": "rafael nadal",
+  "nota1": 8,
+  "nota2": 9,
+  "nota3": 10 
+}
+
+###
+
+### Ver todos los alumnos
+GET {{url}}/alumnos
+
+###
+
+### Ver un alumno y su estado
+GET {{url}}/alumnos/rafael nadal
+
+###
+
+### Modificar alumno
+PUT {{url}}/alumnos/rafael nadal
+Content-Type: application/json
+
+{
+  "nota1": 6,
+  "nota2": 7,
+  "nota3": 8
+}
+
