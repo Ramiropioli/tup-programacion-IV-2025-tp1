@@ -1,0 +1,15 @@
+@url = http://localhost:3000
+### Calcular perímetro y superficie
+POST {{url}}/calcular
+Content-Type: application/json
+
+{
+  "largo": 7,
+  "ancho": 7
+}
+
+###
+
+### ver todos los cálculos
+GET {{url}}/calculos
+
