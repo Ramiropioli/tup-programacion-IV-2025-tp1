@@ -1,0 +1,28 @@
+@url = http://localhost:5000
+
+### 
+
+### Agregar tareas
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+  "nombre": "entregar trabajo practico",
+  "completada": true
+}
+
+###
+
+### Ver todas las tareas
+GET {{url}}/tareas
+
+###
+
+### Ver solo tareas completadas
+GET {{url}}/tareas?completadas=true
+
+###
+
+### Ver solo tareas incompletas
+GET {{url}}/tareas?completadas=false
+
